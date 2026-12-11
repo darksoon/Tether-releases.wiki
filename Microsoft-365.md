@@ -25,7 +25,7 @@ Eine Verbindung pro Kunden-Tenant: PowerShell mit Exchange Online, Entra/Intune 
 
 ## Öffnen
 
-Doppelklick öffnet einen PowerShell-Tab in Tether. Er meldet sich an den gewählten Diensten an – im normalen Microsoft-Anmeldefenster, **mit MFA**. Danach arbeitest du im Tab wie gewohnt:
+Doppelklick öffnet – unter Windows standardmäßig – ein **eigenes PowerShell-Fenster** (Option „In eigenem PowerShell-Fenster öffnen“). Die Anmeldung läuft dort wie in einer selbst geöffneten PowerShell über Windows und funktioniert am zuverlässigsten. Ohne die Option öffnet sich stattdessen ein PowerShell-Tab in Tether. Er meldet sich an den gewählten Diensten an – im normalen Microsoft-Anmeldefenster, **mit MFA**. Danach arbeitest du im Tab wie gewohnt:
 
 ```powershell
 Get-Mailbox -ResultSize 10
@@ -33,6 +33,7 @@ Get-MgUser -Top 10
 Get-MgDeviceManagementManagedDevice -Top 10 | Select DeviceName, OperatingSystem, ComplianceState
 ```
 
+- **Im Tab kreist die Anmeldung** („Konto auswählen“ → „Anmeldung wird versucht“ → zurück)? Dann meldet Edge automatisch mit deinem eigenen Firmenkonto an, das der Kunden-Tenant ablehnt. Lösung: „In eigenem PowerShell-Fenster öffnen“ einschalten.
 - **Kommt kein Anmeldefenster?** Es kann hinter Tether liegen (Alt+Tab). Sonst mit **Strg+C** abbrechen, in der Verbindung **Anmeldung per Gerätecode** einschalten und neu öffnen: Der Tab zeigt dann einen Code, den du auf <https://microsoft.com/devicelogin> eingibst. (Manche Kunden sperren das per Conditional Access.)
 - Die Anmeldung gilt **nur für diesen Tab**. Zwei Tabs von zwei Kunden mischen sich nicht.
 - Tether speichert dafür **keine Tokens**.

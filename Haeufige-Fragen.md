@@ -22,6 +22,9 @@ Der Passbolt-Eintrag muss zum **Hyper-V-Host** gehören, nicht zur VM. Die Anmel
 ### Der M365-Tab bleibt bei „Exchange Online …“ stehen
 Das Anmeldefenster liegt vermutlich hinter Tether (Alt+Tab) oder kommt nicht. Mit Strg+C abbrechen, in der Verbindung **Anmeldung per Gerätecode** einschalten und neu öffnen. Ab Version 0.12.2 meldet sich Tether ohne den Windows-Anmeldedienst (WAM) an, der in Tabs nicht funktioniert.
 
+### M365: Anmeldung kreist zwischen „Konto auswählen“ und „Anmeldung wird versucht“
+Passiert im Tether-Tab, wenn Edge automatisch mit dem eigenen Firmenkonto anmeldet. In der Verbindung **In eigenem PowerShell-Fenster öffnen** einschalten (ab 0.12.4 Standard für neue Verbindungen).
+
 ### Im M365-Tab steht „Modul … fehlt“
 Den angezeigten `Install-Module`-Befehl im Tab ausführen, Tab schließen, neu öffnen.
 

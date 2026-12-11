@@ -16,6 +16,13 @@ Eine Verbindung pro Kunden-Tenant: PowerShell mit Exchange Online, Entra/Intune 
    - **Power Platform / PowerApps**
 4. Speichern.
 
+### Aus Passbolt übernehmen
+
+- **Eine Verbindung:** im Dialog **Konto aus Passbolt übernehmen …**, Eintrag suchen – Konto und (falls leer) Tenant werden übernommen.
+- **Viele auf einmal:** **Import → M365-Tenants aus Passbolt**. Tether listet alle Einträge, deren Benutzer eine Microsoft-365-Anmeldung ist (z. B. `admin@krume.onmicrosoft.com`), du wählst aus, gibst einen Ordner an und **anlegen**.
+
+Übernommen werden nur Tenant, Konto und Name – kein Passwort. Das Passwort gibst du im Microsoft-Anmeldefenster ein (die Passbolt-Erweiterung im Browser hilft dabei).
+
 ## Öffnen
 
 Doppelklick öffnet einen PowerShell-Tab in Tether. Er meldet sich an den gewählten Diensten an – im normalen Microsoft-Anmeldefenster, **mit MFA**. Danach arbeitest du im Tab wie gewohnt:
@@ -26,6 +33,7 @@ Get-MgUser -Top 10
 Get-MgDeviceManagementManagedDevice -Top 10 | Select DeviceName, OperatingSystem, ComplianceState
 ```
 
+- **Kommt kein Anmeldefenster?** Es kann hinter Tether liegen (Alt+Tab). Sonst mit **Strg+C** abbrechen, in der Verbindung **Anmeldung per Gerätecode** einschalten und neu öffnen: Der Tab zeigt dann einen Code, den du auf <https://microsoft.com/devicelogin> eingibst. (Manche Kunden sperren das per Conditional Access.)
 - Die Anmeldung gilt **nur für diesen Tab**. Zwei Tabs von zwei Kunden mischen sich nicht.
 - Tether speichert dafür **keine Tokens**.
 - Mit Power Platform läuft der Tab in Windows PowerShell 5.1 (das Modul kann nur das), sonst in PowerShell 7, wenn installiert.

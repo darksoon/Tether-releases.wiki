@@ -1,5 +1,7 @@
 # Häufige Fragen
 
+> **Etwas geht nicht?** Einstellungen → Über / Beta → **Diagnose exportieren …** (oder Strg+K → „Diagnose exportieren“). Die Textdatei enthält Fehlermeldungen und Schritte, keine Passwörter oder Tokens. Kurz durchsehen und an den Support schicken.
+
 ### Windows warnt beim Start („Unbekannter Herausgeber“)
 Tether ist noch nicht mit einem Firmenzertifikat signiert. **Weitere Informationen → Trotzdem ausführen.** Die Updates selbst sind signiert.
 

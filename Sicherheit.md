@@ -10,6 +10,10 @@
 | Passbolt | nur der Verweis auf den Eintrag; dein Account-Kit verschlüsselt | Passwort wird beim Verbinden geholt, nicht gespeichert |
 | Microsoft 365 | nichts für die PowerShell; Edge-Profil pro Tenant für die Portale | wie ein normales Browser-Profil |
 
+## Diagnose-Log
+
+Für die Fehlersuche merkt sich Tether Fehlermeldungen und wichtige Schritte (z. B. die Anmeldeschritte in M365-Tabs) – verschlüsselt, die letzten zehn Starts, ohne Passwörter und Tokens. Es verlässt den Rechner nur, wenn du es unter **Einstellungen → Über / Beta → Diagnose exportieren** selbst als Textdatei speicherst.
+
 ## Master-Passwort
 
 Ohne Master-Passwort ist die Verschlüsselung an dein Windows-Konto gebunden. Mit Master-Passwort (**Einstellungen → Sicherheit & Protokolle**) ist Tether nach dem Start und nach dem Sperren nur damit zu öffnen – und ein portabler Ordner lässt sich auf einen anderen Rechner mitnehmen.
